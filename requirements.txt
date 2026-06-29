@@ -1,0 +1,15 @@
+pymysql
+cryptography
+fastapi
+databases
+pydantic
+sqlalchemy
+python-dotenv
+httpx
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+fastapi_mail
+pytest
+uvicorn[standard]
+gunicorn

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Lipidomics</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Montserrat"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Lato"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="page_style.css" />
+  </head>
+  <body id="myPage" data-spy="scroll" data-target=".navbar" data-offset="60">
+    <nav class="navbar navbar-default navbar-fixed-top">
+      <div class="container">
+        <div class="navbar-header">
+          <button
+            type="button"
+            class="navbar-toggle"
+            data-toggle="collapse"
+            data-target="#myNavbar"
+          ></button>
+
+          <!-- <div style="justify-content: space-around"> -->
+          <a class="navbar-brand" href="#myPage"
+            ><img
+              src="wsu-primary-horz-fnol-color-600.jpg"
+              alt="SOM WSU"
+              style="
+                height: 20px;
+                margin-bottom: 8px;
+                box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+              " /></a
+          ><a class="navbar-brand" href="#myPage">Lipidomics Core Facility</a>
+          <!-- </div> -->
+        </div>
+
+        <div class="collapse navbar-collapse" id="myNavbar">
+          <ul class="nav navbar-nav navbar-right">
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#portfolio">PORTFOLIO</a></li>
+            <li><a href="#pricing">PRICING</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="jumbotron text-center">
+      <!-- <h1>Welcome</h1>
+      <p>We specialize in blablabla</p> -->
+      <!-- Image Carousel -->
+      <div
+        id="myCarousel"
+        class="carousel slide text-center carousel-padding"
+        data-ride="carousel"
+      >
+        <!-- Indicators -->
+        <ol class="carousel-indicators">
+          <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+          <li data-target="#myCarousel" data-slide-to="1"></li>
+          <!-- <li data-target="#myCarousel" data-slide-to="2"></li> -->
+        </ol>
+
+        <!-- Wrapper for slides -->
+        <div class="carousel-inner" role="listbox">
+          <div class="item active">
+            <img src="image1.jpg" class="d-block" alt="Image 1" />
+            <div class="carousel-caption d-none d-md-block">
+              <h3>Welcome</h3>
+              <p>Lipidomics Core Facility</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="image2.jpg" class="d-block" alt="Image 2" />
+          </div>
+          <!-- <div class="item">
+            <img src="image3.jpg" class="d-block w-100" alt="Image 3" />
+          </div> -->
+        </div>
+
+        <!-- Left and right controls -->
+        <a
+          class="left carousel-control"
+          href="#myCarousel"
+          role="button"
+          data-slide="prev"
+        >
+          <span
+            class="glyphicon glyphicon-chevron-left"
+            aria-hidden="true"
+          ></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a
+          class="right carousel-control"
+          href="#myCarousel"
+          role="button"
+          data-slide="next"
+        >
+          <span
+            class="glyphicon glyphicon-chevron-right"
+            aria-hidden="true"
+          ></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Container (About Section) -->
+    <div id="about" class="container-fluid">
+      <div class="row">
+        <div class="col-sm-10">
+          <h4>
+            Alert: All users MUST declare the presence of any infectious agents
+            (e.g. viruses, pathogenic bacteria, etc.) and/or toxins (known or
+            potential) in the samples at the time of service request submission.
+          </h4>
+          <br />
+          <p>
+            The Lipidomics Core Facility conducts comprehensive analysis of
+            cellular lipids that encompass fatty acyls, glycerolipids,
+            glycerophospholipids, sphingolipids, sterol lipids, and prenol
+            lipids; in essence the study of the lipid metabolome. Structural
+            diversity of the lipids stemming from the multifarious combination
+            of structural entities like the fatty acids, glycerol, choline,
+            glucosides, isoprenoid units, etc., makes the analysis of the
+            lipidome extremely complex. Adding to this complexity, numerous
+            pathways involved in the biosynthesis, turnover, and metabolism make
+            the lipid pool of the cell highly dynamic. Analysis of such a
+            complex and dynamic metabolome not only provides important clues
+            about signaling cascades at the cellular level but also would be an
+            invaluable tool to study pathophysiology. Such studies are possible
+            with the advent of sophisticated mass spectrometric techniques.
+            Lipidomics Core Facility of the Pathology Department at Wayne State
+            University offers an extensive array of analytical services to
+            investigate the lipidome. The services include sample preparation,
+            lipid identification by mass spectrometry, shotgun and LC-MS lipid
+            profiling, LC-MS lipid quantification, and training in sample
+            preparation methods. For essential information to access our Core
+            Services please follow the Link The Lipidomics Core Facility is
+            supported by NIH grants. All users must acknowledge NIH grant
+            support for the Lipidomics core in their publications with the
+            following text: This study was supported in part by grants from
+            National Institutes of Health S10RR027926 and S10OD032292 to the
+            Lipidomics Core Facility of Wayne State University
+          </p>
+          <br /><button class="btn btn-default btn-lg">Get in Touch</button>
+        </div>
+        <div class="col-sm-2">
+          <span class="fas fa-flask logo"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid bg-grey">
+      <div class="row">
+        <div class="col-sm-2">
+          <span class="fas fa-vials logo"> </span>
+        </div>
+        <div class="col-sm-10">
+          <h2>Our Values</h2>
+          <br />
+          <h4>
+            <strong>MISSION:</strong> Our mission lorem ipsum dolor sit amet,
+            consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat.
+          </h4>
+          <br />
+          <p>
+            <strong>VISION:</strong> Our vision Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex ea commodo consequat.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Container (Services Section) -->
+    <div id="services" class="container-fluid text-center">
+      <h2>ANALYTICAL SERVICES</h2>
+      <h4>Any service offered by the core begins with a consultation...</h4>
+      <br />
+      <div class="row slideanim">
+        <div class="col-sm-4">
+          <span class="glyphicon glyphicon glyphicon-cog logo-small"></span>
+          <h4>Sample Preparation</h4>
+          <p>
+            Both Shotgun and LC-MS analysis of biological samples for lipids
+            requires extraction and reconstitution in the solvent system
+            suitable for analysis.
+          </p>
+        </div>
+        <div class="col-sm-4">
+          <span
+            class="glyphicon glyphicon glyphicon-list-alt logo-small"
+          ></span>
+          <h4>Qualitative LC-MS or Shotgun lipid profiling</h4>
+          <p>
+            Evaluation of changing lipid profiles in samples collected under
+            different conditions requires the establishment of the profile. This
+            may involve the establishment of known lipid metabolite profile or
+            identification of novel lipid metabolites, or a combination of both.
+            This service is central to all discovery work.
+          </p>
+        </div>
+        <div class="col-sm-4">
+          <span class="glyphicon glyphicon glyphicon-scale logo-small"></span>
+          <h4>Quantitative analysis of lipids</h4>
+          <p>
+            This generally involves targeted lipid analysis. Once a lipid
+            profile is established, different samples can be compared to
+            ascertain quantitative changes in the target lipids. For example,
+            the entire range of prostaglandins and their metabolites (more than
+            150) can be quantitatively compared between normal, pre-malignant,
+            and neoplastic tissue specimens. Alternatively, a single enzymatic
+            product such as 12(S)-HETE or a combination of different pathway
+            metabolites can quantitatively compared. Lipid classes currently
+            analyzed: Fatty acyl lipids (includes monohydroxy fatty acids, oxo
+            fatty acids, epoxy fatty acids and their corresponding dihydroxy
+            products, trihydroxy fatty acids (including lipoxins and resolvins),
+            leukotrienes (including peptido leukotrienes), prostaglandins,
+            thromboxanes, and their metabolites), sphingolipids,
+            glycerophospholipids, glycerolipids, sterol lipids, and prenol
+            lipids. However, there is no limit to the classes of lipids that can
+            be quantified by the core.
+          </p>
+        </div>
+      </div>
+      <br /><br />
+      <div class="row slideanim">
+        <div class="col-sm-4">
+          <span class="glyphicon glyphicon glyphicon-stats logo-small"></span>
+          <h4>LC-MS method development</h4>
+          <p>
+            Methods are already in place for the detection and quantification of
+            most lipids listed above. However, sample-specific and/or any novel
+            metabolite-specific methods require developmental work.
+          </p>
+        </div>
+        <div class="col-sm-4">
+          <span class="glyphicon glyphicon glyphicon-th-list logo-small"></span>
+          <h4>Data analysis</h4>
+          <p>
+            Analysis and presentation of both qualitative and quantitative LC-MS
+            data in the form easily understandable to the investigator as well
+            as interpretation assistance, where necessary.
+          </p>
+        </div>
+        <div class="col-sm-4">
+          <span
+            class="glyphicon glyphicon glyphicon-tree-conifer logo-small"
+          ></span>
+          <h4>SERVICE</h4>
+          <p>
+            Decision tree assistance:Please refer to the lipid classification at
+            <a href="https://lipidomics.wayne.edu/lipid-classes">LipidClases</a>
+
+            The decision tree below helps in planning your service request:
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Container (Portfolio Section) -->
+    <div id="portfolio" class="container-fluid text-center bg-grey">
+      <h2>Announcements</h2>
+      <br />
+      <!-- <h4>What we have created</h4>
+      <div class="row text-center slideanim">
+        <div class="col-sm-4">
+          <div class="thumbnail">
+            <img src="paris.jpg" alt="Paris" width="400" height="300" />
+            <p><strong>Paris</strong></p>
+            <p>Yes, we built Paris</p>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="thumbnail">
+            <img src="newyork.jpg" alt="New York" width="400" height="300" />
+            <p><strong>New York</strong></p>
+            <p>We built New York</p>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="thumbnail">
+            <img
+              src="sanfran.jpg"
+              alt="San Francisco"
+              width="400"
+              height="300"
+            />
+            <p><strong>San Francisco</strong></p>
+            <p>Yes, San Fran is ours</p>
+          </div>
+        </div>
+      </div>
+      <br />
+
+      <h2>What our customers say</h2> -->
+      <div
+        id="myCarousel"
+        class="carousel slide text-center"
+        data-ride="carousel"
+      >
+        <!-- Indicators -->
+        <ol class="carousel-indicators">
+          <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+          <li data-target="#myCarousel" data-slide-to="1"></li>
+          <li data-target="#myCarousel" data-slide-to="2"></li>
+        </ol>
+
+        <!-- Wrapper for slides -->
+        <div class="carousel-inner" role="listbox">
+          <div class="item active">
+            <h4>"Text1"<br /><span>Text2</span></h4>
+          </div>
+          <div class="item">
+            <h4>"Text3"<br /><span>Text4</span></h4>
+          </div>
+          <div class="item">
+            <h4>"Text5"<br /><span>Text6</span></h4>
+          </div>
+        </div>
+
+        <!-- Left and right controls -->
+        <a
+          class="left carousel-control"
+          href="#myCarousel"
+          role="button"
+          data-slide="prev"
+        >
+          <span
+            class="glyphicon glyphicon-chevron-left"
+            aria-hidden="true"
+          ></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a
+          class="right carousel-control"
+          href="#myCarousel"
+          role="button"
+          data-slide="next"
+        >
+          <span
+            class="glyphicon glyphicon-chevron-right"
+            aria-hidden="true"
+          ></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Container (Pricing Section) -->
+    <div id="pricing" class="container-fluid">
+      <div class="text-center">
+        <h2>Lipidomics Analysis Services</h2>
+        <h4>Choose a payment plan that fits your research needs</h4>
+      </div>
+      <div class="row slideanim">
+        <div class="col-sm-4 col-xs-12">
+          <div class="panel panel-default text-center">
+            <div class="panel-heading">
+              <h1>Basic</h1>
+            </div>
+            <div class="panel-body">
+              <p><strong>Liquid Samples</strong> - $43.60/sample</p>
+              <p><strong>Solid Tissue Samples</strong> - $58.26/sample</p>
+              <p>
+                <strong>Quantitative LC-MS Analysis</strong> - $48.62/sample
+              </p>
+            </div>
+            <div class="panel-footer">
+              <h3>Estimate Only</h3>
+              <h4>Submit Service Request</h4>
+              <button class="btn btn-lg">Sign Up</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-4 col-xs-12">
+          <div class="panel panel-default text-center">
+            <div class="panel-heading">
+              <h1>Pro</h1>
+            </div>
+            <div class="panel-body">
+              <p><strong>LC-MS Method Development</strong> - $97.05/h</p>
+              <p>
+                <strong>Qualitative Analysis</strong> - $97.05/h +
+                $242.64/sample
+              </p>
+              <p>
+                <strong>Fatty Acid Analysis</strong> - $55.70 to $60.50/sample
+              </p>
+            </div>
+            <div class="panel-footer">
+              <h3>Estimate Only</h3>
+              <h4>Submit Service Request</h4>
+              <button class="btn btn-lg">Sign Up</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-4 col-xs-12">
+          <div class="panel panel-default text-center">
+            <div class="panel-heading">
+              <h1>Premium</h1>
+            </div>
+            <div class="panel-body">
+              <p><strong>LC-MS Instrument Time (NIH Funded)</strong> - $39/h</p>
+              <p>
+                <strong>LC-MS Instrument Time (Other Funding)</strong> - $61/h
+              </p>
+              <p><strong>Service Request Consultation</strong> - Customized</p>
+            </div>
+            <div class="panel-footer">
+              <h3>Estimate Only</h3>
+              <h4>Contact Us for Custom Plan</h4>
+              <button class="btn btn-lg">Contact</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Container (Contact Section) -->
+    <div id="contact" class="container-fluid bg-grey">
+      <h2 class="text-center">CONTACT</h2>
+      <div class="row">
+        <div class="col-sm-5">
+          <h2>Krishna Rao Maddipati, Ph.D.</h2>
+          <h4>
+            Professor, Department of Pathology Director, Lipidomics Core
+            Faciltiy
+          </h4>
+          <p>
+            <span class="glyphicon glyphicon-map-marker"></span> 435 Chemistry
+            Bldg., 5101 Cass Ave, Detroit, MI 48202
+          </p>
+          <p><span class="glyphicon glyphicon-phone"></span> 313-577-2088</p>
+          <p><span class="glyphicon glyphicon-fax"></span> 313-577-0798</p>
+          <p>
+            <span class="glyphicon glyphicon-envelope"></span>
+            maddipati@wayne.edu
+          </p>
+        </div>
+
+        <div class="col-sm-7 slideanim">
+          <div class="row">
+            <div class="col-sm-6 form-group">
+              <input
+                class="form-control"
+                id="name"
+                name="name"
+                placeholder="Name"
+                type="text"
+                required
+              />
+            </div>
+            <div class="col-sm-6 form-group">
+              <input
+                class="form-control"
+                id="email"
+                name="email"
+                placeholder="Email"
+                type="email"
+                required
+              />
+            </div>
+          </div>
+          <textarea
+            class="form-control"
+            id="comments"
+            name="comments"
+            placeholder="Comment"
+            rows="5"
+          ></textarea
+          ><br />
+          <div class="row">
+            <div class="col-sm-12 form-group">
+              <button class="btn btn-default pull-right" type="submit">
+                Send
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="container-fluid text-center">
+      <a href="#myPage" title="To Top">
+        <span class="glyphicon glyphicon-chevron-up"></span>
+      </a>
+      <p>&copy; 2024 Lipidomics Department - Wayne State University</p>
+      <img src="som_horz_color.jpg" alt="SOM WSU" style="height: 50px" />
+    </footer>
+
+    <script>
+      $(document).ready(function () {
+        // Add smooth scrolling to all links in navbar + footer link
+        $(".navbar a, footer a[href='#myPage']").on("click", function (event) {
+          // Make sure this.hash has a value before overriding default behavior
+          if (this.hash !== "") {
+            // Prevent default anchor click behavior
+            event.preventDefault();
+
+            // Store hash
+            var hash = this.hash;
+
+            // Using jQuery's animate() method to add smooth page scroll
+            // The optional number (900) specifies the number of milliseconds it takes to scroll to the specified area
+            $("html, body").animate(
+              {
+                scrollTop: $(hash).offset().top,
+              },
+              900,
+              function () {
+                // Add hash (#) to URL when done scrolling (default click behavior)
+                window.location.hash = hash;
+              }
+            );
+          } // End if
+        });
+
+        $(window).scroll(function () {
+          $(".slideanim").each(function () {
+            var pos = $(this).offset().top;
+
+            var winTop = $(window).scrollTop();
+            if (pos < winTop + 600) {
+              $(this).addClass("slide");
+            }
+          });
+        });
+
+        $("#imageCarousel").carousel();
+
+        // Enable carousel controls
+        $(".carousel-control-prev").click(function () {
+          $("#imageCarousel").carousel("prev");
+        });
+        $(".carousel-control-next").click(function () {
+          $("#imageCarousel").carousel("next");
+        });
+      });
+    </script>
+  </body>
+</html>
